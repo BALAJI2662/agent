@@ -1,0 +1,27 @@
+P01 Directly addresses the warning about sharing banking credentials with AI.
+P02 Asks how the Starship launch capacity claim is measured.
+P03 Asks about appeals after automated Meta removals.
+P04 Gives an everyday use for WhatsApp file search.
+P05 Imagines how the soundbox outage could affect a tea stall. The time and shop are illustrative.
+P06 Responds to the second Apple warning in a week and asks which models are affected.
+P07 Asks for the proposed hub’s location within Andhra Pradesh.
+P08 Refers to the proposed law’s 81 articles and asks about everyday effects.
+P09 Jokes about the CEO seeking advice from Claude.
+P10 Asks whether Amazon agents can factor in fees and offers. It is a question about a possible feature.
+Q01 Connects the opening caption about a viral competitor to the intended audience.
+Q02 Suggests a founder showing the first shipment. This is an example of founder-led marketing.
+Q03 Picks up the generic quality and affordability claim in the opening caption.
+Q04 The caption mentions ₹50,000. The poorly printed menu is an illustrative example.
+Q05 Applies the logo removal test to the coffee post visible in the clip.
+Q06 Builds on the Instagram makeup image. The shopping anecdote is playful and unverified.
+Q07 Uses the café account on screen to suggest a timely alternative to daily posting.
+Q08 Links the million-view reel and clothing image to actual shopping intent.
+Q09 Responds to the celebrity endorsement question with a skincare example.
+Q10 Asks whether a polished ad makes the brand memorable.
+T01 Uses after-hours work messages as an example of setting boundaries.
+T02 Applies saying no to a family request.
+T03 The episode opens with someone rewriting a text. The WhatsApp example shows how a small exchange can take up too much thought.
+T04 The opening asks which battery a mechanic would recommend. The green battery is visible on the cover. The comment responds to that opening.
+T05 The episode starts and ends with Dixon manufacturing TVs and other devices under other companies’ brand names.
+T06 The episode explicitly discusses the crowded bus ad as an example of how Fevicol entered popular culture.
+T07 The closing narration explicitly connects MRF tyres with cricket bat stickers. The question asks which people remember first.
